@@ -1,0 +1,16 @@
+{
+    "version": "0.0.1",
+    "name": "bas-infoblad-virtuellt-byggande-ledstjarna-nar-nya-slussen-vaxer-fram",
+    "dependencies": {
+        "infopack": "^0.2.2"
+    },
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "infopack",
+        "sbp",
+        "smart built platform"
+    ]
+}

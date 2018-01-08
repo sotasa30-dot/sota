@@ -1,0 +1,1 @@
+Infoblad från BIM Alliance

@@ -1,0 +1,7 @@
+# node folders
+node_modules/
+
+# infopack folders
+work_folder/
+output_files/
+/public
